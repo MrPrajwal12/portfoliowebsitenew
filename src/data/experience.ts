@@ -1,38 +1,24 @@
 export const experience = [
   {
-    org: "Stealth Startup (Fintech)",
+    org: "Stealth Startup",
     role: "Software Engineer",
-    period: "2025 – Present",
+    period: "Jun 2025 – Present",
     summary:
-      "Building product and infrastructure for an early-stage fintech. Details stay private while the company is in stealth.",
+      "Remote Software Engineer building full-stack product—UIs, APIs, and infrastructure for an early-stage company.",
   },
   {
-    org: "VaultOfCodes",
-    role: "Web Developer Intern",
+    org: "VaultofCodes",
+    role: "Web Development Intern",
     period: "Nov – Dec 2023",
     summary:
-      "Built and shipped web pages and small features—HTML, CSS, and JavaScript—on internship timelines.",
-  },
-  {
-    org: "Smart Internz",
-    role: "Salesforce Administrator · Virtual Internship",
-    period: "Oct – Nov 2023",
-    summary:
-      "Worked through Salesforce admin basics: objects, users, and CRM process setup.",
-  },
-  {
-    org: "JPMorgan Chase & Co.",
-    role: "Software Engineering Job Simulation",
-    period: "Jan – Feb 2023",
-    summary:
-      "Completed a software engineering simulation covering financial UI tasks and data handling.",
+      "Built and shipped web pages and small features—HTML, CSS, and JavaScript—including responsive registration flows and internship project pages.",
   },
 ] as const;
 
 export const education = [
   {
-    degree: "B.E. Computer Science & Engineering",
-    school: "St Joseph Engineering College, Vamanjoor",
+    degree: "B.E. Computer Science",
+    school: "St Joseph Engineering College, Mangaluru",
     period: "2021 – 2025",
   },
   {
@@ -47,81 +33,101 @@ export const education = [
   },
 ] as const;
 
+/** Licenses & certifications from LinkedIn (prajwalacharyaofficial) */
 export const certifications = [
   {
-    title: "SJEC Premiere Hackathon — First Place",
-    issuer: "St Joseph Engineering College",
-    period: "Jan 2023",
+    title: "Python OOP: Object Oriented Programming",
+    issuer: "Udemy",
+    period: "Sep 2024",
   },
   {
-    title: "Full Stack Web Development",
+    title: "Salesforce Developer Catalyst Program",
+    issuer: "NASSCOM",
+    period: "Sep 2024",
+  },
+  {
+    title: "Develop GenAI Apps with Gemini and Streamlit",
+    issuer: "Google Cloud Skills Boost",
+    period: "May 2024",
+  },
+  {
+    title: "Introduction to Generative AI",
+    issuer: "Google Cloud Skills Boost",
+    period: "May 2024",
+  },
+  {
+    title: "Level 3: GenAIus Registries",
+    issuer: "Google Cloud Skills Boost",
+    period: "May 2024",
+  },
+  {
+    title: "Prompt Design in Vertex AI",
+    issuer: "Google Cloud Skills Boost",
+    period: "May 2024",
+  },
+  {
+    title: "Salesforce Administrator Virtual Internship",
+    issuer: "SmartInternz",
+    period: "Nov 2023",
+  },
+  {
+    title: "The Full Stack Web Development",
     issuer: "Infosys Springboard",
     period: "Nov 2023",
   },
   {
-    title: "HTML & CSS with HTML5",
-    issuer: "Infosys Springboard",
-    period: "Aug 2023",
-  },
-  {
-    title: "Google Analytics Certification",
-    issuer: "Google",
-    period: "Feb 2023",
-  },
-  {
-    title: "Go for Gold — iAspire Contest",
-    issuer: "Accenture iAspire",
-    period: "May 2024",
+    title: "SJEC Premiere Hackathon",
+    issuer: "St Joseph Engineering College",
+    period: "Jan 2023",
   },
 ] as const;
 
 export const skillGroups = [
   {
-    label: "Interface",
+    label: "Frontend",
     items: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
       "React",
       "Next.js",
-      "TypeScript",
       "Tailwind",
-      "Framer Motion",
-      "GSAP",
     ],
   },
   {
-    label: "Systems",
+    label: "Backend & Data",
     items: [
       "Node.js",
       "Express",
       "Python",
+      "REST APIs",
       "PostgreSQL",
       "MongoDB",
       "Redis",
-      "WebSockets",
-      "REST",
       "Supabase",
+    ],
+  },
+  {
+    label: "Platforms & Cloud",
+    items: [
+      "AWS",
+      "Docker",
+      "DNS",
+      "Salesforce",
+      "Google Cloud",
+      "Streamlit",
       "Razorpay",
     ],
   },
   {
-    label: "Markets",
+    label: "Markets & Automation",
     items: [
       "Algo strategies",
       "Custom indicators",
-      "SR / OI / NTZ",
       "Broker APIs",
       "Realtime feeds",
-      "TradingView indicators",
-      "Heatmap / breakout",
-    ],
-  },
-  {
-    label: "Cloud & Domains",
-    items: [
-      "AWS (EC2/ops)",
-      "Docker",
-      "DNS",
-      "Domain providers",
-      "Deploy & cutover",
+      "TradingView",
     ],
   },
 ] as const;

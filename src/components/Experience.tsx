@@ -102,7 +102,7 @@ export function Experience() {
 
             <Reveal className="mt-12" delay={0.1}>
               <h3 className="mono text-[0.65rem] uppercase tracking-[0.18em] text-subtle">
-                Recognition
+                Licenses &amp; certifications
               </h3>
               <ul className="mt-6 space-y-4">
                 {certifications.map((cert) => (

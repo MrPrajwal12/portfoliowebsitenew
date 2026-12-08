@@ -10,7 +10,7 @@ export function JsonLd() {
     jobTitle: site.role,
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Mangalore",
+      addressLocality: "Mangaluru",
       addressCountry: "IN",
     },
     sameAs: [site.social.github, site.social.linkedin],

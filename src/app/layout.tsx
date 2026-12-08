@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     "Algo trading systems",
     "AWS",
     "DNS",
-    "Mangalore",
+    "Mangaluru",
   ],
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,

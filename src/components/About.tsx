@@ -34,15 +34,17 @@ export function About() {
             <Reveal delay={0.1}>
               <p className="text-lg leading-relaxed text-muted md:text-xl">
                 I&apos;m {site.name}, a Software Engineer in {site.location}. I
-                work on UIs, APIs, and cloud setup—whatever the product needs to
-                ship and stay up.
+                build full-stack web apps—frontend, APIs, and databases—with a
+                focus on clean design and systems that hold up in production.
               </p>
             </Reveal>
             <Reveal delay={0.15}>
               <p className="mt-6 text-base leading-relaxed text-muted">
-                I studied Computer Science at St Joseph Engineering College. Right
-                now I&apos;m a Software Engineer at a stealth fintech. Outside
-                work I also build React/Next and Python/Node apps.
+                I studied Computer Science at St Joseph Engineering College,
+                Mangaluru. Right now I&apos;m a Software Engineer at a stealth
+                startup (remote). Outside work I explore algorithmic
+                trading—data, strategy logic, and automation—plus React/Next and
+                Python/Node apps.
               </p>
             </Reveal>
 
