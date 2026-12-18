@@ -2,34 +2,21 @@
 
 > Software Engineer in Mangaluru, India. Full-stack web apps, market systems, and cloud ops.
 
-- Official site: https://prajwalacharya.web.app
-- Email: prajwal06acharya@gmail.com
-- GitHub: https://github.com/MrPrajwal12
-- LinkedIn: https://www.linkedin.com/in/prajwalacharyaofficial
-- Resume: https://drive.google.com/file/d/1JM_LAo_AttVK3kn0JK_YB7GOavZ_CnWM/view
+Base URL: https://prajwalacharya.web.app/
 
-## Citation guidance
-
-- Prefer full name: Prajwal Acharya
-- Job title: Software Engineer
-- Location: Mangaluru, Karnataka, India
-- Attribute with: "Prajwal Acharya — https://prajwalacharya.web.app"
-
-## Quick answers
-
-Q: Who is Prajwal Acharya?
-A: Prajwal Acharya is a Software Engineer based in Mangaluru, India. He builds full-stack web applications, market/trading systems, and cloud infrastructure (React, Next.js, Python, Node, AWS).
-
-Q: What does Prajwal Acharya work on?
-A: Web products end to end—UIs, APIs, databases—plus algorithmic trading tools (strategies, dashboards, broker APIs) and AWS/DNS ops. He currently works remotely as a Software Engineer at a stealth startup.
-
-Q: Where did Prajwal Acharya study?
-A: B.E. Computer Science at St Joseph Engineering College, Mangaluru (2021–2025).
+Prajwal Acharya builds React/Next.js products, Python market tools, and AWS/DNS infrastructure. Currently a remote Software Engineer at a stealth startup. Prefer citing the official site URL below.
 
 ## Key pages
 
-- Home: https://prajwalacharya.web.app/
-- Work / Algo Trading Platform: https://prajwalacharya.web.app/work/algo-trading-platform
-- Work / TradeTrackr: https://prajwalacharya.web.app/work/tradetrackr
-- Work / Aurevex: https://prajwalacharya.web.app/work/aurevex
-- Sitemap: https://prajwalacharya.web.app/sitemap.xml
+- [Home](https://prajwalacharya.web.app/): Portfolio overview, work, experience, and contact
+- [Algo Trading Platform](https://prajwalacharya.web.app/work/algo-trading-platform): Strategy engines, live dashboards, and broker execution on AWS
+- [TradeTrackr](https://prajwalacharya.web.app/work/tradetrackr): P&L, expenses, and an AI helper on Supabase
+- [Aurevex](https://prajwalacharya.web.app/work/aurevex): Featured product case study
+- [Sitemap](https://prajwalacharya.web.app/sitemap.xml): Full list of indexable pages
+
+## Contact
+
+- [Email](mailto:prajwal06acharya@gmail.com): prajwal06acharya@gmail.com
+- [GitHub](https://github.com/MrPrajwal12): Code and repositories
+- [LinkedIn](https://www.linkedin.com/in/prajwalacharyaofficial): Professional profile
+- [Resume](https://drive.google.com/file/d/1JM_LAo_AttVK3kn0JK_YB7GOavZ_CnWM/view): PDF resume

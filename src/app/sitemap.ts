@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
-      url: site.url,
+      url: `${site.url}/`,
       lastModified,
       changeFrequency: "weekly",
       priority: 1,

@@ -30,7 +30,9 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/" as const,
       })),
     ],
-    sitemap: `${site.url}/sitemap.xml`,
-    host: site.url,
+    sitemap: [
+      `${site.url}/sitemap.xml`,
+      `${site.url}/google-sitemap.xml`,
+    ],
   };
 }

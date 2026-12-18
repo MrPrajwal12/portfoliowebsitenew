@@ -4,8 +4,9 @@
   --bg: #f4f4f5;
   --bg-elevated: #ffffff;
   --fg: #18181b;
-  --fg-muted: #71717a;
-  --fg-subtle: #a1a1aa;
+  /* Contrast ≥ 4.5:1 on --bg (#f4f4f5) for WCAG AA */
+  --fg-muted: #3f3f46;
+  --fg-subtle: #52525b;
   --accent: #0e7490;
   --accent-soft: #ecfeff;
   --accent-hover: #155e75;
