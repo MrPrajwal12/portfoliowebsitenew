@@ -62,7 +62,7 @@ export function JsonLd() {
     "@id": `${site.url}/#profile`,
     url: site.url,
     name: `${site.name} · Portfolio`,
-    dateModified: "2026-12-18",
+    dateModified: "2026-12-18T10:00:00+05:30",
     mainEntity: { "@id": personId },
     about: { "@id": personId },
     isPartOf: { "@id": websiteId },
