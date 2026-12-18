@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getProject, projects } from "@/data/projects";
+import { site } from "@/data/site";
 import { Reveal } from "@/components/Reveal";
 
 type PageProps = {
@@ -20,13 +21,23 @@ export async function generateMetadata({
   const { slug } = await params;
   const project = getProject(slug);
   if (!project) return { title: "Project" };
+  const url = `${site.url}/work/${project.slug}`;
   return {
-    title: project.title,
-    description: `${project.subtitle}. ${project.role} · ${project.stack.slice(0, 4).join(", ")}.`,
+    title: `${project.title} — Case Study`,
+    description: `${project.subtitle}. Built by Prajwal Acharya (${project.role}). Stack: ${project.stack.slice(0, 5).join(", ")}.`,
+    alternates: {
+      canonical: `/work/${project.slug}`,
+    },
     openGraph: {
-      title: project.title,
+      title: `${project.title} | Prajwal Acharya`,
       description: project.subtitle,
       type: "article",
+      url,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${project.title} | Prajwal Acharya`,
+      description: project.subtitle,
     },
   };
 }
@@ -50,8 +61,28 @@ async function CaseStudyContent({ params }: PageProps) {
   const project = getProject(slug);
   if (!project) notFound();
 
+  const creativeWork = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: project.title,
+    description: project.subtitle,
+    dateCreated: project.year,
+    url: `${site.url}/work/${project.slug}`,
+    image: `${site.url}${project.cover}`,
+    author: {
+      "@type": "Person",
+      name: site.name,
+      url: site.url,
+    },
+    keywords: project.stack.join(", "),
+  };
+
   return (
     <article className="relative z-10 pb-24 pt-28 md:pb-32 md:pt-36">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(creativeWork) }}
+      />
       <div className="section-pad container-max">
         <Reveal>
           <Link

@@ -6,7 +6,8 @@ export const site = {
   location: "Mangaluru, India",
   email: "prajwal06acharya@gmail.com",
   phone: "+91 8867145014",
-  url: "https://prajwalacharya.dev",
+  /** Live canonical host — must resolve (do not point at a broken custom domain). */
+  url: "https://prajwalacharya.web.app",
   resumeUrl:
     "https://drive.google.com/file/d/1JM_LAo_AttVK3kn0JK_YB7GOavZ_CnWM/view?usp=drive_link",
   social: {

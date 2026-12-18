@@ -5,7 +5,7 @@ import { site } from "@/data/site";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-11-13");
+  const lastModified = new Date("2026-12-18");
 
   const work = projects.map((project) => ({
     url: `${site.url}/work/${project.slug}`,

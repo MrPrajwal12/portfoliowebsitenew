@@ -33,39 +33,53 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} · ${site.role}`,
-    template: `%s · ${site.name}`,
+    default: `${site.name} | Software Engineer in Mangaluru`,
+    template: `%s | ${site.name}`,
   },
-  description: `${site.name} — ${site.role} based in ${site.location}. ${site.tagline} Building web products, market systems, AWS ops, and DNS/domain infrastructure.`,
+  description: `${site.name} is a Software Engineer in ${site.location}. ${site.tagline} Portfolio of React/Next.js products, Python market systems, AWS ops, and full-stack shipping.`,
   keywords: [
     "Prajwal Acharya",
-    "Software Engineer",
-    "Full Stack",
-    "Next.js",
-    "React",
-    "Python",
+    "Prajwal Acharya Software Engineer",
+    "Software Engineer Mangaluru",
+    "Full Stack Developer Mangaluru",
+    "Full Stack Developer Karnataka",
+    "Next.js developer India",
+    "React developer Mangaluru",
+    "Python developer",
     "Algo trading systems",
     "AWS",
-    "DNS",
-    "Mangaluru",
+    "portfolio",
   ],
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,
   publisher: site.name,
+  category: "technology",
+  applicationName: `${site.name} Portfolio`,
   alternates: {
     canonical: "/",
+    types: {
+      "text/plain": [{ url: "/llms.txt", title: "llms.txt" }],
+    },
   },
   openGraph: {
-    type: "website",
+    type: "profile",
     locale: "en_IN",
     url: site.url,
     siteName: `${site.name} Portfolio`,
-    title: `${site.name} · ${site.role}`,
-    description: `${site.tagline} Web, markets, and cloud systems.`,
+    title: `${site.name} | Software Engineer in Mangaluru`,
+    description: `${site.tagline} Based in ${site.location}.`,
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: `${site.name} — ${site.role}`,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} · ${site.role}`,
+    title: `${site.name} | Software Engineer in Mangaluru`,
     description: site.tagline,
   },
   robots: {
@@ -87,6 +101,10 @@ export const metadata: Metadata = {
       { url: "/favicon.ico" },
     ],
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
+  manifest: "/site.webmanifest",
+  other: {
+    "ai-content": "human-authored",
   },
 };
 
